@@ -1,0 +1,684 @@
+/* =========================================
+   SERVICES — ULTRA PREMIUM FINAL+ (2026)
+   Cinematic • Glass • Luxury • Responsive
+========================================= */
+
+.services-wrapper {
+  position: relative;
+  padding: 180px 20px 140px;
+  overflow: hidden;
+}
+
+/* =========================================
+   HERO → SERVICES TRANSITION
+========================================= */
+
+.services-wrapper::before {
+  content: "";
+  position: absolute;
+  top: -140px;
+  left: 0;
+  width: 100%;
+  height: 220px;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,0),
+    rgba(0,0,0,0.92)
+  );
+
+  z-index: 1;
+}
+
+/* =========================================
+   BACKGROUND IMAGE
+========================================= */
+
+.services-bg {
+  position: absolute;
+  inset: 0;
+
+  background: url("/services-bg2.png") center/cover no-repeat;
+
+  filter:
+    brightness(0.82)
+    contrast(1.05)
+    saturate(1.05)
+    blur(2px);
+
+  transform: scale(1.05);
+  z-index: 0;
+}
+
+/* =========================================
+   CINEMATIC OVERLAY
+========================================= */
+
+.services-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(0,0,0,0.25),
+      rgba(0,0,0,0.75)
+    ),
+    radial-gradient(
+      circle at 50% 35%,
+      rgba(255,255,255,0.06),
+      transparent 65%
+    );
+
+  z-index: 1;
+}
+
+/* =========================================
+   DEPTH VIGNETTE
+========================================= */
+
+.services-wrapper::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background:
+    radial-gradient(
+      circle at center,
+      transparent 50%,
+      rgba(0,0,0,0.58) 100%
+    );
+
+  z-index: 1;
+}
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.services-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1180px;
+  margin: auto;
+  text-align: center;
+}
+
+/* =========================================
+   TITLE
+========================================= */
+
+.services-title {
+  font-size: 42px;
+  color: white;
+  margin-bottom: 80px;
+  letter-spacing: -0.5px;
+
+  text-shadow:
+    0 10px 40px rgba(0,0,0,0.7);
+}
+
+/* =========================================
+   GRID DESKTOP
+========================================= */
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 34px;
+}
+
+/* =========================================
+   PREMIUM GLASS CARD
+========================================= */
+
+.service-card {
+  position: relative;
+  padding: 44px 30px;
+  border-radius: 26px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255,255,255,0.08),
+      rgba(255,255,255,0.02)
+    );
+
+  backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255,255,255,0.18);
+
+  box-shadow:
+    0 20px 70px rgba(0,0,0,0.85),
+    inset 0 0 40px rgba(255,255,255,0.05);
+
+  overflow: hidden;
+  transition: all 0.45s ease;
+}
+
+/* =========================================
+   FEATURED SPOTLIGHT CARD
+========================================= */
+
+.service-card.featured {
+  border: 1px solid rgba(255,160,60,0.6);
+
+  box-shadow:
+    0 25px 90px rgba(0,0,0,0.95),
+    0 0 60px rgba(255,160,60,0.25);
+
+  transform: scale(1.05);
+}
+
+/* =========================================
+   LIGHT SWEEP REFLECTION
+========================================= */
+
+.service-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255,255,255,0.35),
+    transparent
+  );
+
+  opacity: 0;
+  transform: translateX(-100%);
+  transition: 0.7s ease;
+}
+
+.service-card:hover::before {
+  opacity: 1;
+  transform: translateX(100%);
+}
+
+/* =========================================
+   HOVER
+========================================= */
+
+.service-card:hover {
+  transform: translateY(-14px) scale(1.04);
+
+  border-color: rgba(255,255,255,0.35);
+
+  box-shadow:
+    0 35px 120px rgba(0,0,0,0.95),
+    0 0 60px rgba(255,255,255,0.08);
+}
+
+/* =========================================
+   ICON + GLOW
+========================================= */
+
+.service-icon {
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 16px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255,255,255,0.14),
+      rgba(255,255,255,0.04)
+    );
+
+  border: 1px solid rgba(255,255,255,0.22);
+  backdrop-filter: blur(10px);
+  color: white;
+
+  box-shadow:
+    0 10px 30px rgba(0,0,0,0.6),
+    inset 0 0 20px rgba(255,255,255,0.05);
+
+  transition: 0.4s;
+}
+
+/* ICON GLOW */
+
+.service-card:hover .service-icon {
+  box-shadow:
+    0 0 25px rgba(255,160,60,0.7),
+    0 0 60px rgba(255,160,60,0.35);
+}
+
+/* =========================================
+   TEXT
+========================================= */
+
+.service-card h3 {
+  color: white;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.service-card p {
+  color: #d6d6d6;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   CTA STRIP
+========================================= */
+
+.services-cta {
+  margin-top: 100px;
+  padding: 50px 30px;
+  border-radius: 26px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255,160,60,0.15),
+      rgba(0,0,0,0.65)
+    );
+
+  border: 1px solid rgba(255,160,60,0.35);
+
+  backdrop-filter: blur(16px);
+
+  box-shadow:
+    0 25px 90px rgba(0,0,0,0.9);
+}
+
+.services-cta h3 {
+  color: white;
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.services-cta p {
+  color: #d6d6d6;
+  margin-bottom: 24px;
+}
+
+.services-cta a {
+  display: inline-block;
+  padding: 14px 30px;
+  border-radius: 40px;
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+
+  background: linear-gradient(
+    90deg,
+    #ff7a18,
+    #ffb347
+  );
+
+  box-shadow:
+    0 0 25px rgba(255,160,60,0.6);
+
+  transition: 0.3s;
+}
+
+.services-cta a:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 0 40px rgba(255,160,60,0.9);
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* =========================================
+   MOBILE — SWIPE SLIDER
+========================================= */
+
+@media (max-width: 560px) {
+
+  .services-wrapper {
+    padding: 120px 14px 90px;
+  }
+
+  .services-title {
+    font-size: 24px;
+    margin-bottom: 28px;
+  }
+
+  /* Horizontal slider */
+
+  .services-grid {
+    display: flex;
+    overflow-x: auto;
+    gap: 14px;
+    padding-bottom: 10px;
+    scroll-snap-type: x mandatory;
+  }
+
+  .services-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .service-card {
+    min-width: 78%;
+    scroll-snap-align: center;
+
+    padding: 20px 16px;
+    border-radius: 18px;
+  }
+
+  .service-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .service-card h3 {
+    font-size: 16px;
+  }
+
+  .service-card p {
+    font-size: 12px;
+  }
+
+  .services-cta {
+    margin-top: 60px;
+    padding: 30px 20px;
+  }
+}
+/* =========================================
+   WORKSHOP
+========================================= */
+
+  /* =========================================
+   WRAPPER
+========================================= */
+
+.reels-wrapper {
+  position: relative;
+  padding: 180px 0 160px;
+  overflow: hidden;
+}
+
+/* =========================================
+   HERO → REELS TRANSITION FADE
+========================================= */
+
+.reels-wrapper::before {
+  content: "";
+  position: absolute;
+  top: -120px;
+  left: 0;
+  width: 100%;
+  height: 200px;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,0),
+    rgba(0,0,0,0.9)
+  );
+
+  z-index: 1;
+}
+
+/* =========================================
+   BACKGROUND IMAGE
+========================================= */
+
+.reels-bg {
+  position: absolute;
+  inset: 0;
+
+  background: url("/reels-bg.png") center/cover no-repeat;
+
+  filter:
+    brightness(0.82)
+    contrast(1.05)
+    saturate(1.05)
+    blur(2px);
+
+  transform: scale(1.06);
+  z-index: 0;
+}
+
+/* =========================================
+   CINEMATIC OVERLAY
+========================================= */
+
+.reels-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(0,0,0,0.15),
+      rgba(0,0,0,0.75)
+    ),
+
+    radial-gradient(
+      circle at 50% 35%,
+      rgba(255,255,255,0.06),
+      transparent 65%
+    );
+
+  z-index: 1;
+}
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.reels-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+/* =========================================
+   TITLE
+========================================= */
+
+.reels-title {
+  font-size: 40px;
+  color: white;
+  margin-bottom: 70px;
+
+  letter-spacing: -0.4px;
+
+  text-shadow:
+    0 10px 40px rgba(0,0,0,0.7);
+}
+
+/* =========================================
+   SLIDER CONTAINER
+========================================= */
+
+.reels-slider {
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+}
+
+/* Edge fade for premium look */
+
+.reels-slider::before,
+.reels-slider::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 140px;
+  height: 100%;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.reels-slider::before {
+  left: 0;
+  background: linear-gradient(to right, #000, transparent);
+}
+
+.reels-slider::after {
+  right: 0;
+  background: linear-gradient(to left, #000, transparent);
+}
+
+/* =========================================
+   TRACK (AUTO SCROLL — SLOW)
+========================================= */
+
+.reels-track {
+  display: flex;
+  gap: 26px;
+  width: max-content;
+
+  animation: reelsScroll 60s linear infinite;
+}
+
+/* Pause on hover */
+
+.reels-slider:hover .reels-track {
+  animation-play-state: paused;
+}
+
+/* =========================================
+   AUTO HORIZONTAL SCROLL
+========================================= */
+
+@keyframes reelsScroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* =========================================
+   REEL CARD
+========================================= */
+
+.reel-card {
+  position: relative;
+
+  width: 240px;
+  height: 420px;
+
+  border-radius: 26px;
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255,255,255,0.08),
+      rgba(255,255,255,0.02)
+    );
+
+  backdrop-filter: blur(16px);
+
+  border: 1px solid rgba(255,255,255,0.18);
+
+  box-shadow:
+    0 25px 80px rgba(0,0,0,0.85);
+
+  flex-shrink: 0;
+
+  transition: transform 0.5s ease,
+              box-shadow 0.5s ease;
+}
+
+/* Glass reflection sweep */
+
+.reel-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255,255,255,0.35),
+    transparent
+  );
+
+  opacity: 0;
+  transform: translateX(-100%);
+  transition: 0.7s ease;
+}
+
+/* Hover premium effect */
+
+.reel-card:hover {
+  transform: scale(1.06);
+
+  box-shadow:
+    0 40px 120px rgba(0,0,0,0.95);
+}
+
+.reel-card:hover::before {
+  opacity: 1;
+  transform: translateX(100%);
+}
+
+/* =========================================
+   VIDEO
+========================================= */
+
+.reel-card video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  transition: 0.7s ease;
+}
+
+/* Hover zoom */
+
+.reel-card:hover video {
+  transform: scale(1.1);
+}
+
+/* =========================================
+   MOBILE OPTIMIZATION
+========================================= */
+
+@media (max-width: 768px) {
+
+  .reels-wrapper {
+    padding: 130px 0 110px;
+  }
+
+  .reels-title {
+    font-size: 26px;
+    margin-bottom: 36px;
+  }
+
+  .reel-card {
+    width: 180px;
+    height: 320px;
+    border-radius: 18px;
+  }
+
+  /* Extra slow cinematic scroll */
+
+  .reels-track {
+    animation-duration: 90s;
+  }
+
+  /* Reduce edge fade */
+
+  .reels-slider::before,
+  .reels-slider::after {
+    width: 60px;
+  }
+}

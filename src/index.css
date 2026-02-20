@@ -1,0 +1,27 @@
+/* RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+
+body {
+  font-family: Inter, system-ui, Arial;
+  background: radial-gradient(
+      circle at 20% 20%,
+      #111 0%,
+      #050505 40%,
+      #000 100%
+  );
+  color: white;
+  min-height: 100vh;
+}
+
+/* SMOOTH SCROLL */
+
+html {
+  scroll-behavior: smooth;
+}

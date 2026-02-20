@@ -1,0 +1,381 @@
+/* =========================================
+   BIKE KITS — MID DARK GREY PREMIUM
+   Studio • Metallic • Glass • Luxury
+========================================= */
+
+/* =========================================
+   WRAPPER
+========================================= */
+
+.kits-wrapper {
+  position: relative;
+  padding: 140px 24px 160px;
+  overflow: hidden;
+}
+
+/* =========================================
+   METALLIC GREY BACKGROUND
+========================================= */
+
+.kits-bg {
+  position: absolute;
+  inset: 0;
+
+  background:
+
+    /* Base studio grey gradient */
+    linear-gradient(
+      180deg,
+      #1a1d21 0%,
+      #20242a 40%,
+      #171a1f 100%
+    ),
+
+    /* Soft light reflection */
+    radial-gradient(
+      circle at 20% 18%,
+      rgba(255,255,255,0.06),
+      transparent 55%
+    ),
+
+    /* Right ambient glow */
+    radial-gradient(
+      circle at 85% 82%,
+      rgba(255,255,255,0.05),
+      transparent 60%
+    ),
+
+    /* Center spotlight */
+    radial-gradient(
+      circle at 50% 35%,
+      rgba(255,255,255,0.04),
+      transparent 70%
+    );
+
+  z-index: 0;
+}
+
+/* =========================================
+   CINEMATIC OVERLAY
+========================================= */
+
+.kits-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+
+    linear-gradient(
+      to bottom,
+      rgba(0,0,0,0.35),
+      rgba(0,0,0,0.75)
+    ),
+
+    radial-gradient(
+      circle at center,
+      transparent 55%,
+      rgba(0,0,0,0.65) 100%
+    );
+
+  backdrop-filter: blur(6px);
+  z-index: 1;
+}
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.kits-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1340px;
+  margin: auto;
+  text-align: center;
+}
+
+/* =========================================
+   TRENDING BADGE
+========================================= */
+
+.kits-badge {
+  display: inline-block;
+  padding: 9px 22px;
+  margin-bottom: 20px;
+
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.18);
+
+  color: #d6d6d6;
+  font-size: 13px;
+  font-weight: 600;
+
+  border-radius: 30px;
+  backdrop-filter: blur(10px);
+}
+
+/* =========================================
+   TITLE
+========================================= */
+
+.kits-title {
+  font-size: 42px;
+  color: #f2f2f2;
+  margin-bottom: 80px;
+  letter-spacing: -0.4px;
+
+  text-shadow:
+    0 10px 40px rgba(0,0,0,0.6);
+}
+
+/* =========================================
+   GRID
+========================================= */
+
+.kits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 42px;
+}
+
+/* =========================================
+   KIT CARD — METALLIC GLASS
+========================================= */
+
+.kit-card {
+  position: relative;
+  border-radius: 26px;
+  overflow: hidden;
+
+  background:
+
+    linear-gradient(
+      145deg,
+      rgba(255,255,255,0.06),
+      rgba(255,255,255,0.02)
+    );
+
+  backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255,255,255,0.12);
+
+  box-shadow:
+    0 20px 60px rgba(0,0,0,0.85),
+    inset 0 0 20px rgba(255,255,255,0.03);
+
+  transition: all 0.35s ease;
+}
+
+/* Hover Lift */
+
+.kit-card:hover {
+  transform: translateY(-12px) scale(1.02);
+
+  border-color: rgba(255,255,255,0.25);
+
+  box-shadow:
+    0 30px 80px rgba(0,0,0,0.95),
+    0 0 40px rgba(255,255,255,0.08);
+}
+
+/* =========================================
+   TRENDING TAG
+========================================= */
+
+.kit-tag {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+
+  background: linear-gradient(
+    90deg,
+    #8e8e8e,
+    #cfcfcf
+  );
+
+  color: #111;
+  font-size: 11px;
+  font-weight: 700;
+
+  padding: 6px 12px;
+  border-radius: 30px;
+
+  box-shadow:
+    0 8px 20px rgba(255,255,255,0.25);
+}
+
+/* =========================================
+   IMAGE PLATE
+========================================= */
+
+.kit-img {
+  height: 230px;
+  padding: 18px;
+
+  background:
+    linear-gradient(
+      180deg,
+      #1f2227,
+      #14171b
+    );
+}
+
+.kit-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 14px;
+  transition: 0.5s ease;
+}
+
+.kit-card:hover img {
+  transform: scale(1.06);
+}
+
+/* =========================================
+   INFO
+========================================= */
+
+.kit-info {
+  padding: 20px 20px 26px;
+  text-align: left;
+}
+
+.kit-info h3 {
+  color: #f2f2f2;
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.kit-price {
+  color: #cfcfcf;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+/* =========================================
+   BUTTON
+========================================= */
+
+.kit-btn {
+  display: inline-block;
+  padding: 9px 18px;
+  border-radius: 30px;
+
+  background: linear-gradient(
+    90deg,
+    #6e6e6e,
+    #9c9c9c
+  );
+
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+
+  box-shadow:
+    0 10px 24px rgba(255,255,255,0.15);
+
+  transition: 0.3s ease;
+}
+
+.kit-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   VIEW ALL BUTTON
+========================================= */
+
+.kits-viewall {
+  margin-top: 80px;
+}
+
+.viewall-btn {
+  display: inline-block;
+  padding: 15px 38px;
+  border-radius: 40px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255,255,255,0.10),
+      rgba(255,255,255,0.02)
+    );
+
+  border: 1px solid rgba(255,255,255,0.18);
+
+  color: #f2f2f2;
+  font-weight: 600;
+  text-decoration: none;
+
+  backdrop-filter: blur(10px);
+
+  transition: 0.3s ease;
+}
+
+.viewall-btn:hover {
+  transform: translateY(-4px);
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+  .kits-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* =========================================
+   MOBILE — 4 CARDS
+========================================= */
+
+@media (max-width: 560px) {
+
+  .kits-wrapper {
+    padding: 100px 14px 90px;
+  }
+
+  .kits-title {
+    font-size: 24px;
+    margin-bottom: 40px;
+  }
+
+  .kits-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  .kit-img {
+    height: 150px;
+    padding: 10px;
+  }
+
+  .kit-info {
+    padding: 12px;
+  }
+
+  .kit-info h3 {
+    font-size: 13px;
+  }
+
+  .kit-price {
+    font-size: 12px;
+  }
+
+  .kit-btn {
+    padding: 7px 12px;
+    font-size: 10px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .kits-grid {
+    grid-template-columns: 1fr;
+  }
+}

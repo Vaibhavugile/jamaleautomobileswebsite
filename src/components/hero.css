@@ -1,0 +1,321 @@
+/* =========================================
+   ULTRA PREMIUM HERO 2026 — FINAL
+   Slider • Cinematic • Luxury Typography
+========================================= */
+
+/* ========== WRAPPER ========== */
+
+.video-hero-wrapper {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* =========================================
+   BACKGROUND IMAGE SLIDER
+========================================= */
+
+.hero-bg-slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  top: 0;
+  left: 0;
+
+  opacity: 0;
+  z-index: 0;
+
+  filter:
+    brightness(0.55)
+    contrast(1.15)
+    saturate(1.05);
+
+  transform: scale(1.04);
+  transition: opacity 1.8s ease-in-out;
+}
+
+.hero-bg-slide.active {
+  opacity: 1;
+  animation: heroZoom 8s ease-in-out forwards;
+}
+
+@keyframes heroZoom {
+  from { transform: scale(1.04); }
+  to { transform: scale(1.12); }
+}
+
+/* =========================================
+   CINEMATIC OVERLAY
+========================================= */
+
+.video-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(0,0,0,0.10),
+      rgba(0,0,0,0.70)
+    ),
+    radial-gradient(
+      circle at 50% 40%,
+      rgba(255,255,255,0.06),
+      transparent 60%
+    );
+
+  z-index: 1;
+}
+
+/* =========================================
+   VIGNETTE DEPTH
+========================================= */
+
+.video-hero-wrapper::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background:
+    radial-gradient(
+      circle at center,
+      transparent 45%,
+      rgba(0,0,0,0.55) 100%
+    );
+
+  z-index: 1;
+}
+
+/* =========================================
+   STUDIO GLOW
+========================================= */
+
+.hero-glow {
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  filter: blur(140px);
+  z-index: 1;
+  opacity: 0.14;
+}
+
+.glow-1 {
+  background: rgba(255,255,255,0.07);
+  top: -140px;
+  left: -140px;
+}
+
+.glow-2 {
+  background: rgba(255,255,255,0.05);
+  bottom: -160px;
+  right: -160px;
+}
+
+/* =========================================
+   CONTENT CONTAINER (LIFTED)
+========================================= */
+
+.video-hero-content {
+  position: relative;
+  z-index: 2;
+
+  height: 100%;
+  max-width: 1200px;
+
+  display: flex;
+  flex-direction: column;
+
+  /* CHANGE THIS */
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+
+  /* REMOVE OLD OFFSET */
+  margin-top: 0;
+
+  /* ADD LOWER SHIFT */
+  transform: translateY(60px);
+
+  padding: 120px 20px 40px;
+}
+
+
+/* =========================================
+   TRUST BADGE
+========================================= */
+
+.trust-badge {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255,255,255,0.18);
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-size: 14px;
+  color: #eee;
+  margin-bottom: 24px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* =========================================
+   TITLE (SOFTENED)
+========================================= */
+
+.hero-title-3d {
+  font-size: 58px;
+  font-weight: 700;
+
+  line-height: 1.12;
+  letter-spacing: -0.5px;
+
+  margin-bottom: 18px;
+  color: white;
+
+  text-shadow:
+    0 4px 12px rgba(0,0,0,0.7),
+    0 8px 28px rgba(0,0,0,0.6);
+
+  transform: perspective(900px) rotateX(4deg);
+}
+
+/* BRAND SIGNATURE LINE */
+
+.hero-title-3d span {
+  display: block;
+  margin-top: 6px;
+
+  font-size: 0.9em;
+  font-weight: 600;
+
+  background: linear-gradient(
+    90deg,
+    #ffffff,
+    #cfcfcf,
+    #ffffff
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* =========================================
+   SUBTITLE (TIGHTER)
+========================================= */
+
+.hero-subtitle {
+  font-size: 17px;
+  color: #cfcfcf;
+  margin-bottom: 30px;
+  max-width: 520px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   STATS ROW
+========================================= */
+
+.hero-stats {
+  display: flex;
+  gap: 18px;
+  margin-top: 26px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.stat-card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.12);
+  backdrop-filter: blur(14px);
+  padding: 16px 24px;
+  border-radius: 16px;
+  text-align: center;
+  min-width: 140px;
+
+  box-shadow: 0 12px 34px rgba(0,0,0,0.55);
+  transition: 0.35s;
+}
+
+.stat-card:hover {
+  transform: translateY(-6px);
+}
+
+.stat-card h3 {
+  color: white;
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+.stat-card p {
+  color: #bbb;
+  font-size: 13px;
+}
+
+/* =========================================
+   SCROLL INDICATOR
+========================================= */
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 24px;
+  height: 42px;
+  border: 2px solid rgba(255,255,255,0.35);
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  padding-top: 6px;
+  z-index: 2;
+}
+
+.scroll-dot {
+  width: 6px;
+  height: 6px;
+  background: white;
+  border-radius: 50%;
+  animation: scrollMove 1.6s infinite;
+}
+
+@keyframes scrollMove {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(14px); opacity: 0; }
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+   .video-hero-content {
+    transform: translateY(20px);
+    padding-top: 100px;
+  }
+
+  .hero-title-3d {
+    font-size: 36px;
+    line-height: 1.15;
+  }
+
+  .hero-subtitle {
+    font-size: 15px;
+    max-width: 90%;
+  }
+
+  .hero-stats {
+    gap: 12px;
+  }
+
+  .stat-card {
+    min-width: 120px;
+    padding: 14px 18px;
+  }
+}

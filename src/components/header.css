@@ -1,0 +1,314 @@
+/* =========================================
+   NAVBAR — ULTRA PREMIUM FULL WIDTH
+   BALANCED HEIGHT • NO CLIP • MOBILE SAFE
+========================================= */
+
+
+/* =========================================
+   FONT — MANTHAN
+========================================= */
+
+@font-face {
+  font-family: "Manthan";
+  src: url("/fonts/Manthan.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+/* =========================================
+   RESET
+========================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   BODY OFFSET
+========================================= */
+
+body {
+  padding-top: 96px;   /* Reduced */
+}
+
+
+/* =========================================
+   NAVBAR WRAPPER
+========================================= */
+
+.premium-navbar-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+
+  /* 🔥 HEIGHT REDUCED */
+  min-height: 92px;
+  height: auto;
+
+  padding: 16px 32px;   /* Reduced */
+
+  display: flex;
+  align-items: center;
+
+  overflow: visible;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,0.97),
+    rgba(0,0,0,0.88)
+  );
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+
+  z-index: 9999;
+  transition: 0.35s ease;
+}
+
+
+/* Scroll */
+
+.premium-navbar-scrolled {
+  background: rgba(0,0,0,0.99);
+}
+
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.premium-navbar-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  max-width: 1320px;
+  margin: auto;
+  width: 100%;
+
+  min-height: 64px;   /* Reduced */
+
+  gap: 24px;
+}
+
+
+/* =========================================
+   BRAND
+========================================= */
+
+.premium-navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+
+  flex-shrink: 0;
+
+  padding-top: 2px;   /* Reduced */
+}
+
+
+/* =========================================
+   LOGO
+========================================= */
+
+.premium-navbar-brand img {
+  height: 60px;
+  width: auto;
+  object-fit: contain;
+
+  transition: 0.35s ease;
+
+  filter: drop-shadow(0 0 16px rgba(255,255,255,0.25));
+}
+
+
+/* =========================================
+   TEXT WRAPPER
+========================================= */
+
+.brand-text-wrapper {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+
+/* =========================================
+   MARATHI TEXT — SAFE BUT COMPACT
+========================================= */
+
+.brand-text-marathi {
+  font-family: "Manthan", sans-serif;
+  font-size: 26px;
+  font-weight: 500;
+
+  /* 🔥 Reduced height but safe */
+  line-height: 2.0;
+  padding-top: 2px;
+
+  letter-spacing: 0.5px;
+
+  background: linear-gradient(
+    90deg,
+    #ffffff 0%,
+    #ffe0c2 40%,
+    #ff9a2f 70%,
+    #ff7a00 100%
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  text-shadow:
+    0 0 6px rgba(0,0,0,0.95),
+    0 0 14px rgba(255,122,0,0.45);
+}
+
+
+/* =========================================
+   LINKS
+========================================= */
+
+.premium-navbar-links {
+  display: flex;
+  gap: 34px;
+  flex-shrink: 0;
+}
+
+.premium-navbar-links a {
+  color: #cfcfcf;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 15px;
+  position: relative;
+  transition: 0.3s;
+}
+
+.premium-navbar-links a:hover {
+  color: white;
+}
+
+.premium-navbar-links a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -8px;
+  left: 0;
+  background: linear-gradient(90deg,#ff3b30,#ff7a00);
+  transition: 0.35s ease;
+}
+
+.premium-navbar-links a:hover::after {
+  width: 100%;
+}
+
+
+/* =========================================
+   CTA
+========================================= */
+
+.premium-navbar-cta {
+  background: linear-gradient(135deg,#ff3b30,#ff7a00);
+  padding: 11px 26px;
+  border-radius: 12px;
+
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+
+  box-shadow: 0 10px 26px rgba(255,59,48,0.45);
+}
+
+
+/* =========================================
+   MOBILE TOGGLE
+========================================= */
+
+.premium-navbar-toggle {
+  display: none;
+  color: white;
+  cursor: pointer;
+}
+
+
+/* =========================================
+   MOBILE MENU
+========================================= */
+
+.premium-mobile-menu {
+  margin-top: 18px;
+  padding: 22px;
+
+  background: rgba(0,0,0,0.96);
+  backdrop-filter: blur(18px);
+
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+  .premium-navbar-links,
+  .premium-navbar-cta {
+    display: none;
+  }
+
+  .premium-navbar-toggle {
+    display: block;
+  }
+
+  .premium-navbar-brand img {
+    height: 52px;
+  }
+
+  .brand-text-marathi {
+    font-size: 20px;
+  }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+  body {
+    padding-top: 78px;
+  }
+
+  .premium-navbar-wrapper {
+    min-height: 74px;
+    padding: 10px 18px;
+  }
+
+  .premium-navbar-brand img {
+    height: 44px;
+  }
+
+  .brand-text-marathi {
+    font-size: 17px;
+    line-height: 1.8;
+    padding-top: 1px;
+  }
+}

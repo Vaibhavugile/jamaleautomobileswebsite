@@ -1,0 +1,247 @@
+/* =========================================
+   FOOTER — PREMIUM MID DARK (MOBILE OPTIMIZED)
+========================================= */
+
+.footer-wrapper {
+  position: relative;
+  padding: 80px 20px 30px;
+  overflow: hidden;
+}
+
+
+/* =========================================
+   BACKGROUND
+========================================= */
+
+.footer-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg,#1a1d22 0%,#121417 100%),
+    radial-gradient(circle at 20% 30%,rgba(255,255,255,0.05),transparent 55%),
+    radial-gradient(circle at 80% 80%,rgba(255,255,255,0.04),transparent 60%);
+  z-index: 0;
+}
+
+.footer-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top,rgba(0,0,0,0.75),rgba(0,0,0,0.2));
+  z-index: 1;
+}
+
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.footer-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: auto;
+}
+
+
+/* =========================================
+   GRID DESKTOP
+========================================= */
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+  gap: 28px;
+  margin-bottom: 50px;
+}
+
+
+/* =========================================
+   BRAND
+========================================= */
+
+.footer-brand h2 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+.footer-brand p {
+  color: #c9c9c9;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+
+/* Social */
+
+.footer-socials {
+  margin-top: 14px;
+  display: flex;
+  gap: 10px;
+}
+
+.footer-socials a {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.08);
+  color: white;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.footer-socials a:hover {
+  background: linear-gradient(90deg,#ff8c2f,#ff5e00);
+}
+
+
+/* =========================================
+   LINKS
+========================================= */
+
+.footer-links h3,
+.footer-contact h3 {
+  color: white;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.footer-links a {
+  display: block;
+  color: #c9c9c9;
+  margin-bottom: 8px;
+  font-size: 14px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #ff8c2f;
+}
+
+
+/* =========================================
+   CONTACT
+========================================= */
+
+.footer-contact p {
+  color: #c9c9c9;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #e5e5e5;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+
+/* =========================================
+   BOTTOM BAR
+========================================= */
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding-top: 16px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.footer-bottom p {
+  color: #bdbdbd;
+  font-size: 13px;
+}
+
+.footer-bottom span {
+  color: #9aa0a6;
+  font-size: 12px;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+  .footer-wrapper {
+    padding: 70px 18px 28px;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+}
+
+
+/* =========================================
+   MOBILE — 2 COLUMN COMPACT
+========================================= */
+
+@media (max-width: 560px) {
+
+  .footer-wrapper {
+    padding: 60px 14px 24px;
+  }
+
+  /* 🔥 Layout Fix */
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-bottom: 30px;
+  }
+
+  /* 🔥 Merge Links + Services */
+  .footer-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 18px;
+  }
+
+  .footer-links h3 {
+    grid-column: span 2;
+    margin-bottom: 6px;
+  }
+
+  /* Brand compact */
+  .footer-brand p {
+    font-size: 13px;
+  }
+
+  .footer-socials a {
+    width: 34px;
+    height: 34px;
+    font-size: 15px;
+  }
+
+  /* Contact spacing */
+  .footer-contact {
+    margin-top: 4px;
+  }
+
+  /* Bottom */
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    padding-top: 12px;
+  }
+
+  .footer-bottom p {
+    font-size: 12px;
+  }
+
+  .footer-bottom span {
+    font-size: 11px;
+  }
+
+}

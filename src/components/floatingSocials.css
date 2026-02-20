@@ -1,0 +1,119 @@
+/* =========================================
+   FLOATING SOCIAL WRAPPER
+========================================= */
+
+.floating-socials {
+  position: fixed;
+  right: 18px;
+  bottom: 22px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  z-index: 9999;
+}
+
+/* =========================================
+   BASE BUTTON
+========================================= */
+
+.social-btn {
+  width: 56px;
+  height: 56px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  color: white;
+  text-decoration: none;
+
+  backdrop-filter: blur(12px);
+
+  box-shadow:
+    0 12px 30px rgba(0,0,0,0.5);
+
+  transition: 0.35s ease;
+}
+
+/* =========================================
+   WHATSAPP
+========================================= */
+
+.social-btn.whatsapp {
+  background: linear-gradient(
+    135deg,
+    #25D366,
+    #128C7E
+  );
+}
+
+.social-btn.whatsapp:hover {
+  transform: scale(1.12);
+  box-shadow:
+    0 0 24px rgba(37,211,102,0.6),
+    0 12px 30px rgba(0,0,0,0.6);
+}
+
+/* =========================================
+   INSTAGRAM
+========================================= */
+
+.social-btn.instagram {
+  background: linear-gradient(
+    135deg,
+    #f58529,
+    #dd2a7b,
+    #8134af
+  );
+}
+
+.social-btn.instagram:hover {
+  transform: scale(1.12);
+  box-shadow:
+    0 0 24px rgba(221,42,123,0.6),
+    0 12px 30px rgba(0,0,0,0.6);
+}
+
+/* =========================================
+   MOBILE OPTIMIZATION
+========================================= */
+
+@media (max-width: 560px) {
+
+  .social-btn {
+    width: 48px;
+    height: 48px;
+  }
+
+  .floating-socials {
+    right: 14px;
+    bottom: 18px;
+  }
+}
+/* =========================================
+   GOOGLE MAPS COLOR ICON
+========================================= */
+
+.social-btn.maps-icon {
+  background: #ffffff;
+  padding: 8px;
+}
+
+.social-btn.maps-icon img {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+}
+
+/* Hover */
+
+.social-btn.maps-icon:hover {
+  transform: scale(1.12);
+  box-shadow:
+    0 0 18px rgba(255,255,255,0.6),
+    0 12px 30px rgba(0,0,0,0.6);
+}

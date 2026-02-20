@@ -1,0 +1,406 @@
+/* =========================================
+   GOOGLE REVIEWS — ULTRA PREMIUM MID DARK
+   Glass • Tesla • Spacious • Filled Summary
+========================================= */
+
+/* =========================================
+   WRAPPER
+========================================= */
+
+.reviews-wrapper {
+  position: relative;
+  padding: 170px 20px 150px;
+  overflow: hidden;
+}
+
+/* =========================================
+   BACKGROUND — MID DARK GREY PREMIUM
+========================================= */
+
+.reviews-bg {
+  position: absolute;
+  inset: 0;
+
+  background:
+
+    linear-gradient(
+      180deg,
+      #1f2329 0%,
+      #15181d 100%
+    ),
+
+    radial-gradient(
+      circle at 18% 22%,
+      rgba(255,255,255,0.06),
+      transparent 60%
+    ),
+
+    radial-gradient(
+      circle at 82% 78%,
+      rgba(255,255,255,0.05),
+      transparent 60%
+    );
+
+  z-index: 0;
+}
+
+/* =========================================
+   OVERLAY DEPTH
+========================================= */
+
+.reviews-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(0,0,0,0.25),
+      rgba(0,0,0,0.75)
+    );
+
+  z-index: 1;
+}
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.reviews-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1250px;
+  margin: auto;
+  text-align: center;
+}
+
+/* =========================================
+   TITLE (FIRST)
+========================================= */
+
+.reviews-title {
+  font-size: 42px;
+  color: white;
+  margin-bottom: 60px;
+  letter-spacing: -0.4px;
+
+  text-shadow:
+    0 10px 40px rgba(0,0,0,0.7);
+}
+
+/* =========================================
+   SUMMARY CARD — FILLED PREMIUM
+========================================= */
+
+.reviews-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 30px 36px;
+  margin-bottom: 80px;
+
+  border-radius: 24px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255,255,255,0.08),
+      rgba(255,255,255,0.02)
+    );
+
+  backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255,255,255,0.18);
+
+  box-shadow:
+    0 25px 80px rgba(0,0,0,0.7);
+}
+
+/* =========================================
+   LEFT SIDE — BRAND + RATING
+========================================= */
+
+.summary-left {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  text-align: left;
+}
+
+/* Brand block */
+
+.summary-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.summary-brand img {
+  width: 46px;
+  height: 46px;
+  object-fit: contain;
+}
+
+.summary-brand h3 {
+  color: white;
+  font-size: 18px;
+  margin-bottom: 2px;
+}
+
+.summary-brand span {
+  font-size: 12px;
+  color: #bfc6cf;
+}
+
+/* Rating number */
+
+.summary-rating {
+  font-size: 46px;
+  font-weight: 700;
+  color: white;
+}
+
+/* Stars */
+
+.summary-stars {
+  color: #ffb347;
+  font-size: 18px;
+}
+
+/* Based text */
+
+.summary-based {
+  color: #aeb6c0;
+  font-size: 13px;
+}
+
+/* =========================================
+   RIGHT BUTTONS
+========================================= */
+
+.summary-right {
+  display: flex;
+  gap: 14px;
+}
+
+.summary-btn {
+  padding: 11px 20px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+/* View */
+
+.view-btn {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.25);
+  color: white;
+}
+
+.view-btn:hover {
+  background: rgba(255,255,255,0.15);
+}
+
+/* Write */
+
+.write-btn {
+  background: linear-gradient(
+    90deg,
+    #ff8c2f,
+    #ff5e00
+  );
+
+  color: white;
+
+  box-shadow:
+    0 10px 30px rgba(255,120,0,0.35);
+}
+
+.write-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   SLIDER
+========================================= */
+
+.reviews-slider {
+  overflow: hidden;
+  position: relative;
+}
+
+/* Edge fade */
+
+.reviews-slider::before,
+.reviews-slider::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 120px;
+  height: 100%;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.reviews-slider::before {
+  left: 0;
+  background: linear-gradient(to right, #15181d, transparent);
+}
+
+.reviews-slider::after {
+  right: 0;
+  background: linear-gradient(to left, #15181d, transparent);
+}
+
+/* =========================================
+   TRACK
+========================================= */
+
+.reviews-track {
+  display: flex;
+  gap: 26px;
+  width: max-content;
+
+  animation: reviewsScroll 45s linear infinite;
+}
+
+.reviews-slider:hover .reviews-track {
+  animation-play-state: paused;
+}
+
+@keyframes reviewsScroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* =========================================
+   REVIEW CARD
+========================================= */
+
+.review-card {
+  width: 320px;
+  padding: 26px;
+  border-radius: 22px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255,255,255,0.08),
+      rgba(255,255,255,0.02)
+    );
+
+  backdrop-filter: blur(16px);
+
+  border: 1px solid rgba(255,255,255,0.18);
+
+  box-shadow:
+    0 20px 60px rgba(0,0,0,0.7);
+
+  text-align: left;
+  flex-shrink: 0;
+
+  transition: 0.4s ease;
+}
+
+.review-card:hover {
+  transform: translateY(-10px);
+}
+
+/* =========================================
+   USER
+========================================= */
+
+.review-user {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.review-user img {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.review-user h4 {
+  color: white;
+  margin-bottom: 4px;
+}
+
+.stars {
+  color: #ffb347;
+  font-size: 14px;
+}
+
+/* =========================================
+   TEXT
+========================================= */
+
+.review-card p {
+  color: #d6d6d6;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+  .reviews-summary {
+    flex-direction: column;
+    gap: 22px;
+    text-align: center;
+  }
+
+  .summary-left {
+    flex-direction: column;
+    text-align: center;
+  }
+
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+  .reviews-wrapper {
+    padding: 120px 14px;
+  }
+
+  .reviews-title {
+    font-size: 26px;
+    margin-bottom: 40px;
+  }
+
+  .review-card {
+    width: 240px;
+    padding: 18px;
+  }
+
+  .reviews-track {
+    animation-duration: 65s;
+  }
+
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 420px) {
+
+  .review-card {
+    width: 200px;
+  }
+
+}
